@@ -1,4 +1,3 @@
-# Front-end
 # Sitecore Installation Guide
 
 This guide provides step-by-step instructions for installing and configuring essential Sitecore packages, setting up a headless site, and integrating Angular JSS.
