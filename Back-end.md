@@ -2,3 +2,6 @@ Welcome to the sitecore-wiki wiki!
 # Back-end
 ## Preparing the local backend development platform.
 https://drive.google.com/file/d/1GgU4uxZz01mEmKkjOz_c0b7d5-VFumVB/view?usp=sharing
+
+## Creating a Page with a List of Items
+https://drive.google.com/file/d/1H22S9oiNryasLeipZClfJ5eshGP_KTa2/view?usp=sharing
