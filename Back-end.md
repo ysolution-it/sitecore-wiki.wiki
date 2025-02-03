@@ -5,3 +5,6 @@ https://drive.google.com/file/d/1GgU4uxZz01mEmKkjOz_c0b7d5-VFumVB/view?usp=shari
 
 ## Creating a Page with a List of Items
 https://drive.google.com/file/d/1H22S9oiNryasLeipZClfJ5eshGP_KTa2/view?usp=sharing
+
+## Moving data from dev to local
+https://drive.google.com/file/d/15A5xIjVQMCsYQOhgE9Y-e3pvzRtCvlQt/view?usp=drive_link
