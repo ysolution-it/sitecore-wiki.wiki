@@ -8,3 +8,10 @@ https://drive.google.com/file/d/1H22S9oiNryasLeipZClfJ5eshGP_KTa2/view?usp=shari
 
 ## Moving data from dev to local
 https://drive.google.com/file/d/15A5xIjVQMCsYQOhgE9Y-e3pvzRtCvlQt/view?usp=drive_link
+
+
+
+## NuGet V3 feed URL (Visual Studio 2015+)
+
+https://nuget.sitecore.com/resources/v3/index.json
+
