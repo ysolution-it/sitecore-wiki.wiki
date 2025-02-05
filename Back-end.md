@@ -15,3 +15,5 @@ https://drive.google.com/file/d/15A5xIjVQMCsYQOhgE9Y-e3pvzRtCvlQt/view?usp=drive
 
 https://nuget.sitecore.com/resources/v3/index.json
 
+## MVC App Demo
+https://github.com/gopigujjula/Sitecore.DemoProject.MVC.git
