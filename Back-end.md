@@ -17,3 +17,7 @@ https://nuget.sitecore.com/resources/v3/index.json
 
 ## MVC App Demo
 https://github.com/gopigujjula/Sitecore.DemoProject.MVC.git
+
+
+## Sitecore Helix
+https://helix.sitecore.com/
