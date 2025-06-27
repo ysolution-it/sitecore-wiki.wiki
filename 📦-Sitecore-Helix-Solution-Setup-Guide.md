@@ -1,6 +1,4 @@
 
-# 📦 Sitecore Helix Solution Setup Guide
-
 This guide outlines the steps to create a new Sitecore solution using the [Helix architecture pattern](https://helix.sitecore.net/), focusing on structure, naming conventions, and configuration tips.
 
 ---
