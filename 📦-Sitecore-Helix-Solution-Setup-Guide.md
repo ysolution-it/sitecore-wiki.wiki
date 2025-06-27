@@ -18,9 +18,23 @@ This guide outlines the steps to create a new Sitecore solution using the [Helix
 - Open Visual Studio.
 - Create a new **Blank Solution**.
 - Name it following company conventions, e.g., `YSolution.Portal.sln`.
+```
+  YSolution is the company name
+  ```
+---
+### 1. Create the Blank Solution
+
+- Open **Visual Studio**.
+- Select **Create a new project** → choose **Blank Solution**.
+- Name the solution using your company's naming convention:
+
+  ```
+  YSolution.Portal.sln
+  ```
+
+  > 💡 Use `YSolution` as the company prefix to maintain consistency across all projects.
 
 ---
-
 ### 2. Create a New Project
 
 - Add a new project to the solution:
@@ -62,7 +76,7 @@ Root
 - ✅ **Do not include technology references** (like "SiteCore") in naming.
 - ✅ **Follow a logical structure**:
   ```
-  YSolution.[Layer].[Module]
+  YSolution.Portal.[Layer].[Module]
   Example: YSolution.Portal.Feature.Navigation
   ```
 
