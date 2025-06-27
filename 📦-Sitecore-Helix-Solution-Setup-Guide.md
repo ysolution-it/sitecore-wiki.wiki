@@ -63,7 +63,7 @@ Root
 - ✅ **Follow a logical structure**:
   ```
   YSolution.[Layer].[Module]
-  Example: YSolution.Feature.Navigation
+  Example: YSolution.Portal.Feature.Navigation
   ```
 
 ---
