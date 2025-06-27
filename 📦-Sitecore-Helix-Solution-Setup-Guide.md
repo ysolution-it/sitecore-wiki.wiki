@@ -1,4 +1,6 @@
 
+# 📦 YSolution Helix Solution Setup Guide
+
 This guide outlines the steps to create a new Sitecore solution using the [Helix architecture pattern](https://helix.sitecore.net/), focusing on structure, naming conventions, and configuration tips.
 
 ---
@@ -17,7 +19,7 @@ This guide outlines the steps to create a new Sitecore solution using the [Helix
 
 - Open Visual Studio.
 - Create a new **Blank Solution**.
-- Name it following your project naming conventions (e.g., `SiteCore.Ysolution.Portal.sln`).
+- Name it following company conventions, e.g., `YSolution.Portal.sln`.
 
 ---
 
@@ -25,9 +27,9 @@ This guide outlines the steps to create a new Sitecore solution using the [Helix
 
 - Add a new project to the solution:
   - Type: **Empty ASP.NET Web Application** (not MVC).
-  - Name: Follow the Helix pattern:
+  - Name it according to Helix conventions:
     ```
-    SiteCore.Ysolution.Portal
+    YSolution.Portal
     └── src
         └── Project
             └── Website
@@ -37,7 +39,7 @@ This guide outlines the steps to create a new Sitecore solution using the [Helix
 
 ## 🧱 Project Structure (Helix-Based)
 
-Here's the folder hierarchy to follow:
+Follow the standard Helix folder hierarchy:
 
 ```
 Root
@@ -51,15 +53,20 @@ Root
         └── Website
 ```
 
-> 📌 Tip: The layers (`Foundation`, `Feature`, `Project`) and modules should be created as needed based on business logic and functionalities.
+> 📌 Tip: The layers (`Foundation`, `Feature`, `Project`) should reflect business concerns and technical boundaries.
 
 ---
 
-## 📝 Notes
+## 📝 Naming Conventions
 
-- Each module should follow its layer's naming convention.
-- Keep modules modular and loosely coupled.
-- Use the same namespace conventions as the folder structure.
+- ✅ **Prefix all solutions and projects** with your company name or abbreviation: `YSolution.`
+- ✅ **Use PascalCase** for all solution, project, and folder names.
+- ✅ **Do not include technology references** (like "SiteCore") in naming.
+- ✅ **Follow a logical structure**:
+  ```
+  YSolution.[Layer].[Module]
+  Example: YSolution.Feature.Navigation
+  ```
 
 ---
 
@@ -72,7 +79,7 @@ After adding the `web.config` file:
 - Set **Build Action** to `None`:
   - Right-click `web.config` → Properties → `Build Action` → **None**
 
-> This prevents it from being compiled or causing web application conflicts during builds.
+> This prevents unnecessary compilation or deployment issues.
 
 ---
 
@@ -80,7 +87,7 @@ After adding the `web.config` file:
 
 ```
 ysolution-portal-backend\
-└── SiteCore.Ysolution.Portal\
+└── YSolution.Portal\
     └── src\
         └── Project\
             └── Website\
@@ -91,5 +98,6 @@ ysolution-portal-backend\
 ## 📚 Next Steps
 
 - Add `Feature`, `Foundation`, and additional `Project` layer modules.
-- Set up Sitecore serialization (e.g., with Sitecore CLI or TDS).
-- Define roles for deployment, templates, and item structure based on the solution goals.
+- Implement Sitecore serialization (e.g., using Sitecore CLI).
+- Define roles for templates, item structure, and deployment.
+- Maintain clear boundaries and decoupling between modules.
