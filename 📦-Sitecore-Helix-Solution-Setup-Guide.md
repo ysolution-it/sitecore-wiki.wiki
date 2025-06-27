@@ -17,7 +17,7 @@ This guide outlines the steps to create a new Sitecore solution using the [Helix
 
 - Open Visual Studio.
 - Create a new **Blank Solution**.
-- Name it following your project naming conventions (e.g., `Ysolution-Portal-Backend.sln`).
+- Name it following your project naming conventions (e.g., `SiteCore.Ysolution.Portal.sln`).
 
 ---
 
