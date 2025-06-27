@@ -1,4 +1,3 @@
-# Sitecore Content Resolver Examples
 
 This document provides concrete code examples for common Content Resolver use cases in Sitecore headless applications.
 
